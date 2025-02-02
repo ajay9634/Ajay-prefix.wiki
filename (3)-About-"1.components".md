@@ -1,6 +1,7 @@
 # Info
 These Start Menu are updated from ajay9634 GitHub source.
 Internet connection is required to update start menu.
+Most links are extracted from winetricks.
 
 ---
 # List of 1.components Start Menu
