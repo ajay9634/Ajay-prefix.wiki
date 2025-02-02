@@ -39,7 +39,7 @@ It's necessary for improving compatibility. It's already default in winlator. It
 
 ### dsound
 
-Different dsound collection from some games.
+Different dsound collection for some games.
 
 ### Dxvk
 
