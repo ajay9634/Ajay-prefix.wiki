@@ -46,3 +46,20 @@ Different dsound collection for some games.
 Different dxvk collection for driver.
 You can install any dxvk by dxvk custom bat , Just type the version number.
 
+### Files
+
+- adobe flash player 32bit - you can play swf games by this player.
+- CFF Explorer - you can modify game exe and other useful function.
+- Dosbox Emu - you can play dos games.
+- dxcapsviewer - check info about current wrapper
+- ResourcesHacker - modify exe
+
+### Fixes
+
+- FAudio - may fix sound issue ,useful in many games like Skyrim etc
+- Fonts - fix missing fonts issue
+- Mango hud for winlator - useful for winlator glibc
+- VB6-Extended - useful in some apps
+- Vcredist 2015-2019 - useful in some games, it May conflict with vc redist 2022
+- missing dlls as skip - useful in old games , missing vc redist dlls
+
