@@ -63,3 +63,60 @@ You can install any dxvk by dxvk custom bat , Just type the version number.
 - Vcredist 2015-2019 - useful in some games, it May conflict with vc redist 2022
 - missing dlls as skip - useful in old games , missing vc redist dlls
 
+### Games-fixes
+
+Games registry and patch collection
+
+### Misc
+
+- CD Tools - bin,iso,MDF etc extract tool
+- Theme - different theme collection, install any then restart the container
+- DXVK_HUD-devinfo,fps(dx9 test).bat - It can show turnip version, device info etc
+
+### Msxml
+
+Old pc games launcher May need it.
+
+### NET
+
+You can install different net framework but it can take huge time, I don't recommend to install it. You can install mono gecko and xnafx.
+
+### Physx
+
+Different physx software collection for different games.
+
+### Registry
+
+Different registry and tweaks.
+
+### Vkd3d
+
+Vkd3d collection
+
+### Wine Mono
+
+It is necessary for net framework games. You can install latest mono and custom mono version.
+
+### Wined3d
+
+Wined3d collection. Some old games may need old wined3d version.
+
+### Winlator dev Tools
+
+- Remove all VC and other dependencies from winlator.bat - run it if you or modmakers messed up vc redist and other dependencies.
+
+### Wrapper (install it after any dxvk)
+
+Ddraw ,d3d8, d3d9 ,glide wrapper collection. Very useful in old games.
+
+### delete downloaded files.bat
+
+You can delete 1.components downloaded files manually by this or you can delete by Android file manager.
+
+### run ib.bat
+
+You can ib.exe by this.
+
+
+
+
