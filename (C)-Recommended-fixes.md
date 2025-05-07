@@ -14,3 +14,6 @@
 - Outlaws - delete ddraw and nglide dlls from game folder then install dgvoodoo2-v2.8-lutris (fix ddraw and nglide).bat
 
 
+### S
+
+- Star Wars Jedi Knight Jedi Academy - Install opengl wrapper to game folder
