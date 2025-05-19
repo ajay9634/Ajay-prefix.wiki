@@ -75,11 +75,19 @@ You can install any dxvk by dxvk custom bat , Just type the version number.
 
 Games registry and patch collection
 
+### Microsoft Samples
+
+It includes many tests - dx9,dx10,dx11, xaudio, Dinput, xinput etc.
+
 ### Misc
 
 - CD Tools - bin,iso,MDF etc extract tool
+- Opengl demos - useful for testing Opengl working status.
 - Theme - different theme collection, install any then restart the container
 - DXVK_HUD-devinfo,fps(dx9 test).bat - It can show turnip version, device info etc
+- Export applied env variables info as txt.bat - it can export mostly applied env variables.
+- GPUInfo by BrunoSX.bat - show GPU info, extensions etc.
+
 
 ### Msxml
 
@@ -109,21 +117,35 @@ It is necessary for net framework games. You can install latest mono and custom 
 
 Wined3d collection. Some old games may need old wined3d version.
 
-### Winlator dev Tools
+### Winlator dev Tools (for winlator only)
 
-- Remove all VC and other dependencies from winlator.bat - run it if you or modmakers messed up vc redist and other dependencies.
+- Access hidden folders - You can access any container files by this. Like you are in Container 1 and you can access container 2 files.
+
+- Backup and Restore Desktop or shortcuts - You can backup current all desktop and shortcuts or restore these from previous backup.
+
+- Install components for winlator 10 or above - You can install Ajay env for better performance and different box64, turnip, dxvk etc.
+
+- Mango hud for winlator gblic longjunyu2 - It's useful only in winlator cmod and  winlator longjunyu2.
 
 ### Wrapper (install it after any dxvk)
 
 Ddraw ,d3d8, d3d9 ,glide wrapper collection. Very useful in old games.
 
+### Ajay Hotkeys.bat
+
+It's useful if you want to run Hotkeys shortcut like alt+F5 = open Taskmgr etc.
+
 ### delete downloaded files.bat
 
 You can delete 1.components downloaded files manually by this or you can delete by Android file manager.
 
-### run ib.bat
+### Install necessary files.bat
 
-You can ib.exe by this.
+You can install it for old games. It's necessary setup for beginners. It won't break anything but don't install it if you are using steam.
+
+### Run ib from drive D.bat
+
+You can run ib.exe by this from Drive D.
 
 
 
