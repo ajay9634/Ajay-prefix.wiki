@@ -35,15 +35,16 @@ Most links are taken from winetricks.
 - cinepak
 - DiracDirectShowFilter-1.0.2
 - ffdshow_beta7_rev3154.bat
+- mediafoundaion by HoodedDeath.bat
 - Xvid-1.3.7.bat
 
 ### DirectX components
 
-It's necessary for improving compatibility. It's already default in winlator. It's part of direct X 2010 June. Install Direct3d bat and native,builtin registry.
+It's necessary for improving compatibility. It's already default in winlator. It's part of direct X 2010 June. Install Direct3d bat and native,builtin registry. Now "Install dmusic,dplay,dshow.bat" is also included. It's not supported in all emu.
 
 ### dsound
 
-Different dsound collection for some games.
+Different dsound collection for some games. recommended dsound is "dsound (DSOAL)".
 
 ### Dxvk
 
@@ -52,17 +53,20 @@ You can install any dxvk by dxvk custom bat , Just type the version number.
 
 ### Files
 
+-7z24.09-zstd-x64 - advanced 7zfm to modify archives.
 - adobe flash player 32bit - you can play swf games by this player.
 - CFF Explorer - you can modify game exe and other useful function.
 - Dosbox Emu - you can play dos games.
 - dxcapsviewer - check info about current wrapper
+- Exe-info-checker - it can show all information like version etc about game exe.
+- nsis-3.11(SFX maker) - powerful tool to create setup installer. 
 - ResourcesHacker - modify exe
 
 ### Fixes
 
 - FAudio - may fix sound issue ,useful in many games like Skyrim etc
 - Fonts - fix missing fonts issue
-- Mango hud for winlator - useful for winlator glibc
+- Microsoft xaudio2_9+redist - useful in some games like RDR. It can fix sound issue.
 - VB6-Extended - useful in some apps
 - Vcredist 2015-2019 - useful in some games, it May conflict with vc redist 2022
 - missing dlls as skip - useful in old games , missing vc redist dlls
