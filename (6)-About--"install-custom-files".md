@@ -1,17 +1,30 @@
-# install custom files
+## install custom files
 
-Put relative files in drive D/Ajay_prefix/install_Custom_files
+*(Note: You can check the selected drive using `Check_Ajay_prefix_status.bat`)*
+
+Place the required files in:  
+**selected drive:/Ajay_prefix/install_Custom_files**
+
+---
 
 ### install custom wined3d or dxvk.bat
 
-Put custom wined3d or dxvk dlls in drive "D:/Ajay_prefix/install_Custom_files/custom-wined3d-dxvk" then install this .bat
+Put custom **wined3d** or **dxvk** DLLs in:  
+`selected drive:/Ajay_prefix/install_Custom_files/custom-wined3d-dxvk`  
+Then run this `.bat` file to install them.
+
+---
 
 ### install mono-gecko offline
 
-Put mono gecko files in drive "D:/Ajay_prefix/install_Custom_files/offline-wine-mono-gecko" then install this
+Place the **Mono** and **Gecko** offline files in:  
+`selected drive:/Ajay_prefix/install_Custom_files/offline-wine-mono-gecko`  
+Then run the installer.
+
+---
 
 ### install Net-Framework offline
 
-Put net framework files in drive "D:/Ajay_prefix/install_Custom_files/offline-NET-Framework" then install this
-
-
+Place offline **.NET Framework** setup files in:  
+`selected drive:/Ajay_prefix/install_Custom_files/offline-NET-Framework`  
+Then execute the corresponding installer.
