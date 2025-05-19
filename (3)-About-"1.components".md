@@ -24,7 +24,7 @@ Most links and scripts are based on **Winetricks**.
 - VKD3D  
 - Wine Mono  
 - WineD3D  
-- Winlator Developer Tools  
+- Winlator Dev Tools  
 - Wrapper (Install after DXVK)  
 - `Ajay Hotkeys.bat`  
 - `Delete Downloaded Files.bat`  
@@ -167,7 +167,7 @@ Useful for older games not compatible with Vulkan.
 
 ---
 
-### Winlator Developer Tools
+### Winlator Dev Tools
 
 > **Note:** For **Winlator** users only.
 
@@ -192,7 +192,7 @@ Includes wrapper libraries:
 
 ### Ajay Hotkeys.bat
 
-Create hotkey shortcuts.  
+Open hotkey shortcuts.  
 Example: `Alt+F5` = Open Task Manager
 
 ---
