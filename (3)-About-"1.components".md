@@ -13,6 +13,7 @@ Most links are taken from winetricks.
 - Files
 - Fixes
 - Games-fixes
+- Microsoft Samples
 - Misc
 - msxml (for old launcher)
 - NET
@@ -21,9 +22,12 @@ Most links are taken from winetricks.
 - Vkd3d
 - Wine Mono
 - Wined3d
+- winlator dev Tools
 - Wrapper (install it after any dxvk)
+- Ajay Hotkeys.bat
 - delete downloaded files.bat
-- Run ib.bat
+- Install necessary files.bat
+- Run ib from drive D.bat
 ---
 
 ### codecs
