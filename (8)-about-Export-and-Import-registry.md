@@ -1,7 +1,19 @@
-It can export and import your games registry , some Games and launcher need this in a new container.
+It can export and import your game registries to:  
+`selected drive:/Ajay_prefix/save_data/users/Registry_backup`
+
+Some games and launchers require this when running in a new container.
+
+---
 
 # Guide
 
-# For same default wine with Ajay prefix - 
+## For the same default Wine with Ajay prefix
 
-You can run "Export All Registry (HCUS + HLMS).bat" for this. It will include all Apps and Games Registry. It's may support in other wine but it's limited. You should Install Ajay prefix registry for this because it include Games save file location too.
+- Run **"Export All Registry (HCUS + HLMS).bat"** to export all registry data.  
+  This includes registries for all apps and games.
+
+- To restore the registry in a new container, run:  
+  **"Import All Registry (HCUS + HLMS).bat"**
+
+> Note: This may work with other Wine prefixes but with limited support.  
+> It’s recommended to use the **Ajay prefix registry**, as it also includes game save file locations.
