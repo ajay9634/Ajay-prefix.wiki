@@ -1,152 +1,217 @@
 # Info
-These Start Menu are updated from ajay9634 GitHub source.
-Internet connection is required to update start menu.
-Most links are taken from winetricks.
+
+These Start Menu scripts are maintained using sources from [ajay9634 on GitHub](https://github.com/ajay9634).  
+An **internet connection is required** to update the Start Menu.  
+Most links and scripts are based on **Winetricks**.
 
 ---
-# List of 1.components Start Menu
 
-- Codecs
-- DirectX components
-- dsound
-- Dxvk
-- Files
-- Fixes
-- Games-fixes
-- Microsoft Samples
-- Misc
-- msxml (for old launcher)
-- NET
-- Physx
-- Registry
-- Vkd3d
-- Wine Mono
-- Wined3d
-- winlator dev Tools
-- Wrapper (install it after any dxvk)
-- Ajay Hotkeys.bat
-- delete downloaded files.bat
-- Install necessary files.bat
-- Run ib from drive D.bat
+# Start Menu: Component List
+
+- Codecs  
+- DirectX Components  
+- DSound  
+- DXVK  
+- Files  
+- Fixes  
+- Game Fixes  
+- Microsoft Samples  
+- Misc  
+- MSXML (for older launchers)  
+- .NET  
+- PhysX  
+- Registry  
+- VKD3D  
+- Wine Mono  
+- WineD3D  
+- Winlator Developer Tools  
+- Wrapper (Install after DXVK)  
+- `Ajay Hotkeys.bat`  
+- `Delete Downloaded Files.bat`  
+- `Install Necessary Files.bat`  
+- `Run IB from Drive D.bat`
+
 ---
 
-### codecs
+### Codecs
 
-- cinepak
-- DiracDirectShowFilter-1.0.2
-- ffdshow_beta7_rev3154.bat
-- mediafoundaion by HoodedDeath.bat
-- Xvid-1.3.7.bat
+- **Cinepak**  
+- **DiracDirectShowFilter 1.0.2**  
+- **FFDShow Beta 7 Rev3154**  
+- **MediaFoundation by HoodedDeath**  
+- **Xvid 1.3.7**
 
-### DirectX components
+---
 
-It's necessary for improving compatibility. It's already default in winlator. It's part of direct X 2010 June. Install Direct3d bat and native,builtin registry. Now "Install dmusic,dplay,dshow.bat" is also included. It's not supported in all emu.
+### DirectX Components
 
-### dsound
+Improves compatibility with older games and software.  
+Already included by default in **Winlator**. Based on **DirectX June 2010**.
 
-Different dsound collection for some games. recommended dsound is "dsound (DSOAL)".
+**Recommended steps:**
+- Install `Direct3D.bat`  
+- Apply the `native,builtin` registry  
+- Then run `Install dmusic, dplay, dshow.bat`
 
-### Dxvk
+> Note: Some emulators may not support all features.
 
-Different dxvk collection for driver.
-You can install any dxvk by dxvk custom bat , Just type the version number.
+---
+
+### DSound
+
+Contains different DSound libraries for compatibility.  
+**Recommended:** `dsound (DSOAL)` for most games.
+
+---
+
+### DXVK
+
+DXVK versions for Vulkan-based rendering.  
+To install a specific version, run `dxvk_custom.bat` and enter the version number.
+
+---
 
 ### Files
 
--7z24.09-zstd-x64 - advanced 7zfm to modify archives.
-- adobe flash player 32bit - you can play swf games by this player.
-- CFF Explorer - you can modify game exe and other useful function.
-- Dosbox Emu - you can play dos games.
-- dxcapsviewer - check info about current wrapper
-- Exe-info-checker - it can show all information like version etc about game exe.
-- nsis-3.11(SFX maker) - powerful tool to create setup installer. 
-- ResourcesHacker - modify exe
+- **7z24.09-zstd-x64** – Advanced 7-Zip GUI for archive management  
+- **Adobe Flash Player (32-bit)** – For playing SWF games  
+- **CFF Explorer** – EXE modifier and analysis tool  
+- **DOSBox Emulator** – Play DOS games  
+- **DXCapsViewer** – Shows current wrapper info  
+- **Exe Info Checker** – Displays detailed EXE metadata  
+- **NSIS 3.11 (SFX Maker)** – Create setup installers  
+- **Resource Hacker** – Modify EXEs and resources
+
+---
 
 ### Fixes
 
-- FAudio - may fix sound issue ,useful in many games like Skyrim etc
-- Fonts - fix missing fonts issue
-- Microsoft xaudio2_9+redist - useful in some games like RDR. It can fix sound issue.
-- VB6-Extended - useful in some apps
-- Vcredist 2015-2019 - useful in some games, it May conflict with vc redist 2022
-- missing dlls as skip - useful in old games , missing vc redist dlls
+- **FAudio** – Fixes sound issues in games like *Skyrim*  
+- **Fonts** – Solves missing font problems  
+- **Microsoft XAudio2_9 + Redist** – Useful in games like *RDR*  
+- **VB6-Extended** – Required by certain older apps  
+- **VC Redist 2015–2019** – Common requirement (conflicts with VC Redist 2022)  
+- **Missing DLLs (Skip)** – Useful for legacy VC runtime support
 
-### Games-fixes
+---
 
-Games registry and patch collection
+### Game Fixes
+
+Includes registry tweaks and patches for popular games.
+
+---
 
 ### Microsoft Samples
 
-It includes many tests - dx9,dx10,dx11, xaudio, Dinput, xinput etc.
+Sample tests and demos for:
+- DirectX 9, 10, 11  
+- XAudio  
+- DirectInput / XInput
+
+---
 
 ### Misc
 
-- CD Tools - bin,iso,MDF etc extract tool
-- Opengl demos - useful for testing Opengl working status.
-- Theme - different theme collection, install any then restart the container
-- DXVK_HUD-devinfo,fps(dx9 test).bat - It can show turnip version, device info etc
-- Export applied env variables info as txt.bat - it can export mostly applied env variables.
-- GPUInfo by BrunoSX.bat - show GPU info, extensions etc.
+- **CD Tools** – Extract ISO, BIN, MDF, etc.  
+- **OpenGL Demos** – Test OpenGL functionality  
+- **Themes** – Apply and test UI themes (restart container after install)  
+- `DXVK_HUD-devinfo,fps(dx9 test).bat` – View GPU and Turnip version info  
+- `Export Applied Env Variables as TXT.bat` – Export current environment settings  
+- `GPUInfo by BrunoSX.bat` – Displays GPU info and supported extensions
 
+---
 
-### Msxml
+### MSXML
 
-Old pc games launcher May need it.
+Required by some old PC game launchers.
 
-### NET
+---
 
-You can install different net framework but it can take huge time, I don't recommend to install it. You can install mono gecko and xnafx.
+### .NET
 
-### Physx
+Supports various .NET Framework versions.  
+> **Warning:** Installation is time-consuming and may be unnecessary.  
+Recommended: Use **Mono**, **Gecko**, or **XNAFX** where possible.
 
-Different physx software collection for different games.
+---
+
+### PhysX
+
+Various NVIDIA PhysX runtimes for different game engines.
+
+---
 
 ### Registry
 
-Different registry and tweaks.
+Registry tweaks and configurations for improved compatibility.
 
-### Vkd3d
+---
 
-Vkd3d collection
+### VKD3D
+
+VKD3D libraries for Direct3D-to-Vulkan translation.
+
+---
 
 ### Wine Mono
 
-It is necessary for net framework games. You can install latest mono and custom mono version.
+Mono runtimes for games requiring .NET.  
+Includes both latest and custom versions.
 
-### Wined3d
+---
 
-Wined3d collection. Some old games may need old wined3d version.
+### WineD3D
 
-### Winlator dev Tools (for winlator only)
+Alternative D3D translation using OpenGL.  
+Useful for older games not compatible with Vulkan.
 
-- Access hidden folders - You can access any container files by this. Like you are in Container 1 and you can access container 2 files.
+---
 
-- Backup and Restore Desktop or shortcuts - You can backup current all desktop and shortcuts or restore these from previous backup.
+### Winlator Developer Tools
 
-- Install components for winlator 10 or above - You can install Ajay env for better performance and different box64, turnip, dxvk etc.
+> **Note:** For **Winlator** users only.
 
-- Mango hud for winlator gblic longjunyu2 - It's useful only in winlator cmod and  winlator longjunyu2.
+- **Access Hidden Folders** – Access files from other containers (e.g., view Container 2 from Container 1)  
+- **Backup & Restore Desktop/Shortcuts** – Save or restore custom configurations  
+- **Install Components for Winlator 10+** – Installs optimized environments, Box64, Turnip, DXVK, etc.  
+- **MangoHUD for Winlator (glibc longjunyu2 only)** – Performance overlay, supported in specific builds
 
-### Wrapper (install it after any dxvk)
+---
 
-Ddraw ,d3d8, d3d9 ,glide wrapper collection. Very useful in old games.
+### Wrapper (Install After DXVK)
+
+Includes wrapper libraries:
+- DDraw  
+- D3D8  
+- D3D9  
+- Glide
+
+> Enhances compatibility with legacy games.
+
+---
 
 ### Ajay Hotkeys.bat
 
-It's useful if you want to run Hotkeys shortcut like alt+F5 = open Taskmgr etc.
+Create hotkey shortcuts.  
+Example: `Alt+F5` = Open Task Manager
 
-### delete downloaded files.bat
+---
 
-You can delete 1.components downloaded files manually by this or you can delete by Android file manager.
+### Delete Downloaded Files.bat
 
-### Install necessary files.bat
+Manually delete files downloaded by 1.components.  
+Alternatively, use your Android file manager.
 
-You can install it for old games. It's necessary setup for beginners. It won't break anything but don't install it if you are using steam.
+---
 
-### Run ib from drive D.bat
+### Install Necessary Files.bat
 
-You can run ib.exe by this from Drive D.
+Installs essential components for old games.  
+Safe for beginners.  
+> **Do not install if using Steam.**
 
+---
 
+### Run IB from Drive D.bat
 
-
+Launches `ib.exe` from the D: drive.
