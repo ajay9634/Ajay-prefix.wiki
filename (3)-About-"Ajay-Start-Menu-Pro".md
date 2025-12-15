@@ -1,12 +1,12 @@
 # Info
 
-These Start Menu scripts are maintained using sources from [ajay9634 on GitHub](https://github.com/ajay9634).  
-An **internet connection is required** to update the Start Menu.  
+These Start Menu Pro Scripts are maintained using sources from [ajay9634 on GitHub](https://github.com/ajay9634).  
+An **internet connection is required** to update.  
 Most links and scripts are based on **Winetricks**.
 
 ---
 
-# Start Menu: Component List
+# Ajay Start Menu Pro : Component List
 
 - Codecs  
 - DirectX Components  
