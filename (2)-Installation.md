@@ -1,30 +1,14 @@
-## ✨ Installation of Ajay prefix v10.18
+## ⚙️ Installation of Ajay Prefix Pro v1.3
 
-- ***Partial Automatic Installation (user interface):*** 
-  
-1. Run `Ajay_prefix.exe` from any location.
-2. Select your desired installation drive (e.g., D: , F:).
-3. Navigate to:  
-       selected_drive:\Ajay_prefix\
-4. Execute the `.bat` file in that folder to complete the installation.
+### 🛠️ Manual Installation
 
-- ***Manual Installation: (compatible)***
-  
-  (some emu doesn't support `Partial Automatic Installation` then follow this method)
-  
-1. Open `Ajay_prefix.exe` as archive by Z archiver or rename extension to zip.
-2. Extract `Ajay_prefix` folder your desired installation drive (e.g., D: , F:). (don't extract it  into any subfolder)
-3. Navigate to:  
-       selected_drive:\Ajay_prefix\
-4. Execute the `.bat` file in that folder to complete the installation.
-
-
-  **Note:** Running `Install_only_start_menu.bat` will only modify the Start menu, leaving the game save data location unchanged.
-
-- **Ajay prefix v10.18 Installation Guide Video** -  
-[![Ajay Prefix Installation Video](https://img.youtube.com/vi/NXCquIv8D4c/0.jpg)](https://youtu.be/yr3tpOhik0Q?si=VHWzmGhFJYA9WgKr)
-
-## ✨ Note - 
-
-Latest winlator bionic unofficial are fixed for Ajay prefix by pissblaster dev. Recommended unofficial fork -  [jhinzuo](https://github.com/jhinzuo/winlator/releases)
-Note - try `manual installation`
+1. 📦 Extract `Ajay Prefix Pro v1.3` using ZArchiver or another archive tool.
+2. ⚙️ Run **Setup (for wine).bat**   OR **wfm2_auto_run.exe** in Emulator _OR_
+3. ⚙️ Run **Setup (Run as Admin for windows 11).bat** in Windows 11
+(If the admin permission issue persists, manually remove the admin check command from the batch file).
+4. 🗂️ Select an **Offline Cache Folder** for online components (any folder, subfolder, or root drive).
+5. 🗂️ Choose a **Save Data Folder** for game saves (any folder, subfolder, or root drive).
+6. 💾 Click **Save Paths** in the Folder Selector, then **Exit**.
+7. ✅ Wait for the automatic installation to complete. If successful, the latest Start Menu will be installed.
+8. 🔄 Restart Windows or your Wine environment.
+9. ✔️ Verify Ajay Prefix Pro status in the Start Menu Viewer.
