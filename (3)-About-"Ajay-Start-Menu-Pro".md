@@ -8,7 +8,7 @@ Most links and scripts are based on **Winetricks**.
 
 # Ajay Start Menu Pro : Component List
 
-- 1. GPU Test 
+- `1. GPU Test`
 - 2. File Manager
 - 3. D3D
 - 4. Dsound
