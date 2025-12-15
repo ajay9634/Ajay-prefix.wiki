@@ -1,30 +1,6 @@
-## install custom files
+You can backup launcher and Games registry by this tool.
 
-*(Note: You can check the selected drive using `Check_Ajay_prefix_status.bat`)*
+>[!Note]
+> wine registry can't be installed on different wine or windows.
 
-Place the required files in:  
-**selected drive:/Ajay_prefix/install_Custom_files**
-
----
-
-### install custom wined3d or dxvk.bat
-
-Put custom **wined3d** or **dxvk** DLLs in:  
-`selected drive:/Ajay_prefix/install_Custom_files/custom-wined3d-dxvk`  
-Then run this `.bat` file to install them.
-
----
-
-### install mono-gecko offline
-
-Place the **Mono** and **Gecko** offline files in:  
-`selected drive:/Ajay_prefix/install_Custom_files/offline-wine-mono-gecko`  
-Then run the installer.
-
----
-
-### install Net-Framework offline
-
-Place offline **.NET Framework** setup files in:  
-`selected drive:/Ajay_prefix/install_Custom_files/offline-NET-Framework`  
-Then execute the corresponding installer.
+![Screenshot_2025-12-15-08-57-32-431_com winlator cmod](https://github.com/user-attachments/assets/cb729022-0234-431d-adf6-327931557723)
