@@ -31,3 +31,19 @@ Ajay Prefix Pro supports a wide range of Windows environments and Wine-based emu
 * **Stability:** The prefix focuses on redirection and UI fixes, meaning your core system files remain intact.
 
 ---
+
+### After installing Ajay Prefix, why are my previous game saves not being detected?
+
+**Reason:**
+This occurs because Ajay Prefix changes the default save path to a new, secure location to prevent data loss. Since your existing saves are still located in the old directory, the game cannot "see" them yet.
+
+**Solution:**
+To restore your progress, you simply need to move or copy your old save data into the new directory structure created by the prefix.
+
+* **Step 1:** Locate your original save files (usually in the old `AppData` or `Documents` folder).
+* **Step 2:** Navigate to the new Ajay Prefix save location.
+* **Step 3:** Paste your files into the corresponding game folder.
+
+> **Tip:** Always verify the specific folder structure of your game (e.g., `Saved Games` vs `Profiles`) before moving files to ensure a perfect match.
+
+---
