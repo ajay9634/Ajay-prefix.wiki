@@ -10,6 +10,26 @@ Additionally, it provides:
 
 ---
 
+### Which folder paths are redirected by Ajay Prefix?
+
+To keep your data safe and accessible, Ajay Prefix automatically redirects the most common system folders where games store their progress.
+
+**Automatically Redirected Folders:**
+The following paths are linked to your secure storage location (usually on your internal/external SD card):
+* `C:\Users\(User name)\AppData`
+* `C:\Users\(User name)\Documents`
+* `C:\Users\(User name)\Saved Games`
+
+**Folders NOT Redirected:**
+* `C:\Users\Public`
+
+**What if my game saves to the Public folder?**
+Some games (especially older titles) store their data in `C:\Users\Public\Documents`. Since this path is **not** automatically redirected, you must use the **Backup & Restore Tool** from the Start Menu to manually archive these saves. 
+
+> **💡 Pro Tip:** If you notice a game isn't saving correctly, check if it has created a folder in `C:\Users\Public`. If it has, make sure to run the Backup tool before deleting your container!
+
+---
+
 ### Which platforms are supported?
 Ajay Prefix Pro supports a wide range of Windows environments and Wine-based emulators. Below is the current compatibility status:
 
