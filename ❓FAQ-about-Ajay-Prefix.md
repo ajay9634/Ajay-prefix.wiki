@@ -37,7 +37,7 @@ Ajay Prefix Pro supports a wide range of Windows environments and Wine-based emu
 | :--- | :--- | :--- |
 | **Windows 11** | ✅ Full Support | Works properly. Moving the **AppData** folder is necessary for full functionality. |
 | **Windows 10** | ⚠️ Partial Support | May work, but you **must** manually copy the AppData folder to the new location to avoid breaking functions. |
-| **Windows 8.1 & Older** | ❌ Not Supported | These versions are no longer supported. |
+| **Windows 8.1 & Older** | ❌ Not Supported | These versions are not supported. |
 | **Android (Wine Emulators)** | ✅ Full Support | Tested and verified on **Winlator (Official/Bionic)**, **GameHub**, and other major emulators. |
 | **Linux (Wine)** | 🛠️ Experimental | Likely to work if 32-bit/64-bit environments are set up. Feedback is welcome! |
 
