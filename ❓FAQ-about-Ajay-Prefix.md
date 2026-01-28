@@ -63,6 +63,23 @@ You should use the **Backup & Restore Tool** included in the Ajay Prefix Start M
 
 ---
 
+### Some of my games stopped working after installing Ajay Prefix. How do I fix this?
+
+**1. Use a Fresh Container (Highly Recommended)**
+For the best stability, you should always install Ajay Prefix into a **clean, fresh container**. Installing it over an existing setup where games and dependencies are already present can sometimes cause configuration conflicts.
+
+**2. Check Your Save Data Paths**
+If a game launches but fails to load your progress, it hasn't "broken"—it simply can't find your saves. Because Ajay Prefix changes the save directory, you must **manually move or copy** your old save data from the original location to the new Ajay Prefix path.
+
+**3. Compatibility Isolation**
+While Ajay Prefix is designed to be non-destructive, the world of Windows emulation is complex. If a specific game refuses to run:
+* **Create a Dedicated Container:** Set up a separate container specifically for that game.
+* **Skip the Prefix:** Do not install Ajay Prefix in that specific container. Some legacy or highly sensitive games prefer a completely "vanilla" environment.
+
+> **Summary:** Ajay Prefix rarely breaks game files, but it does change how the system looks for data. If a conflict occurs, the safest move is to keep that specific game in its own isolated, standard container.
+
+---
+
 ### How can I sync my Ajay Prefix saves across multiple devices?
 
 Since Ajay Prefix Pro redirects your saves to a visible folder on your storage (usually in the `Downloads` or `Z:\home\` directory), syncing is much easier than with standard emulators. You have two main ways to do this:
