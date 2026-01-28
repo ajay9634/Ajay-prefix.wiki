@@ -165,3 +165,27 @@ If you prefer to keep your save files in their default locations but want the co
 * **High Compatibility:** Because it doesn't move system folders, it is the safest option for users who are worried about path conflicts.
 
 > **Note:** Because this is a "Lite" script, it features fewer options than the **Pro** or **v10.19** versions. It is designed to be a simple, one-click solution for setting up a basic gaming environment.
+
+---
+
+### How do I uninstall Ajay Prefix or Ajay Prefix Pro?
+
+The uninstallation process depends on which version you are currently using. Please read carefully to avoid losing access to your data.
+
+#### For Ajay Prefix Pro
+Ajay Prefix Pro is designed with safety in mind and includes an uninstallation path:
+1. **Download the Uninstaller:** Download the `Uninstall_Ajay_Pro.bat` file from the official Release page.
+2. **Run the Script:** Run the file within your container. It will attempt to revert the registry changes and restore default paths.
+
+#### For Ajay Prefix v10.19 (and older)
+**Warning:** Version 10.19 does not have an automated uninstaller because it does not create a registry backup during installation. 
+* To "uninstall" this version, you will likely need to create a new, fresh container.
+* Alternatively, you would have to manually edit the Windows Registry to point the Shell Folders back to the default `C:` drive locations.
+
+#### Important Safety Recommendations
+* **Manual Backups:** Before installing *any* version of Ajay Prefix, it is highly recommended to manually export your registry or back up your container.
+* **Rollback:** If the Pro uninstaller fails for any reason, having a manual backup allows you to "Rollback" your system to its state before the prefix was applied.
+
+> **⚠️ Caution:** Uninstalling the prefix will stop the system from looking at your external save location. Ensure you have moved your saves back to the `C:` drive before uninstalling, or they will appear to be "missing."
+
+---
