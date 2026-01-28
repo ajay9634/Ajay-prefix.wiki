@@ -153,3 +153,15 @@ Most Windows games require these three basic components:
 > **💡 Pro Tip:** If a game doesn't start, check its "System Requirements" page on Steam or PCGamingWiki. It will usually list exactly which version of VC Redist or DirectX is required. **Less is more—only install what you actually need to keep your container fast and stable.**
 
 ---
+
+### I don't want to redirect my game saves, but I still want the Start Menu to install dependencies. How do I do this?
+
+**The Solution:**
+If you prefer to keep your save files in their default locations but want the convenience of the dependency installer, you should use **Ajay Prefix v10.10 (Install Start Menu Only)**.
+
+**How it works:**
+* **No Redirection:** This version does not touch your `AppData` or `Documents` paths. Your saves will remain inside the standard `C:` drive of your container.
+* **Essential Tools:** It includes a "lite" version of the Start Menu, focused specifically on installing the most important dependencies (like VC Redist and Direct3D).
+* **High Compatibility:** Because it doesn't move system folders, it is the safest option for users who are worried about path conflicts.
+
+> **Note:** Because this is a "Lite" script, it features fewer options than the **Pro** or **v10.19** versions. It is designed to be a simple, one-click solution for setting up a basic gaming environment.
