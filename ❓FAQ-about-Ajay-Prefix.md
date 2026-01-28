@@ -82,3 +82,22 @@ Ajay Prefix Pro is the flagship version, featuring a modernized GUI and an expan
 > **Recommendation:** If you want the most complete set of tools and the latest UI improvements, upgrading to the **Pro** version is highly recommended.
 
 ---
+
+### I am a beginner. How do I know which dependencies I need to install?
+
+**The Simple Approach:**
+You don't need to install everything! For most games to run correctly, you only need the installing the necessary files directly from the **Start Menu** and ensuring **Wine Mono** is set up.
+
+**Common Requirements:**
+Most Windows games require these three basic components:
+* **VC Redist (Visual C++):** Required for almost every modern game to launch.
+* **Direct3D / DirectX:** Essential for rendering game graphics and improving performance.
+* **Wine Mono:** Necessary for games that rely on the .NET framework.
+
+**When to install more:**
+* **PhysX:** Only install this if your game specifically mentions "NVIDIA PhysX" or fails to load physics-related files.
+* **XNA Framework:** Usually needed for older indie games or titles built with the XNA engine.
+
+> **💡 Pro Tip:** If a game doesn't start, check its "System Requirements" page on Steam or PCGamingWiki. It will usually list exactly which version of VC Redist or DirectX is required. **Less is more—only install what you actually need to keep your container fast and stable.**
+
+---
