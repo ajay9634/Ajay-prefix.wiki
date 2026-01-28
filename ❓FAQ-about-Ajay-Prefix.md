@@ -67,7 +67,5 @@ If you prefer not to use the cloud, you can move saves manually:
 * **Transfer:** Send the file to your other device via USB, Bluetooth, or apps like **LocalSend**.
 * **Extract:** On the target device, extract the files into the **exact same directory path** where Ajay Prefix expects them.
 
-> **💡 Pro Tip:** If you use **Syncthing**, you can sync your saves directly between your Android phone and PC without using any cloud storage at all—it's private and very fast.
-
 ---
 
