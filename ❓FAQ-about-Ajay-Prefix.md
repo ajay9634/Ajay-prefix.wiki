@@ -48,6 +48,21 @@ To restore your progress, you simply need to move or copy your old save data int
 
 ---
 
+### I am using Ajay Prefix, but some of my games are still saving to the C: drive. What should I do?
+
+**The Situation:**
+While Ajay Prefix redirects many common save locations, some specific games are hardcoded to save only to the `C:` drive (usually deep within the `User/AppData` or `Documents` folders) and cannot be easily redirected.
+
+**The Solution:**
+You should use the **Backup & Restore Tool** included in the Ajay Prefix Start Menu.
+
+* **After Playing:** Once you finish your gaming session, run the **Backup** tool. It will automatically scan the `C:` drive for known save paths and move that data to a secure archive in your external/protected storage.
+* **Switching Containers:** If you move to a new container or reinstall your emulator, simply run the **Restore** tool. It will inject your saved data back into the correct location on the new `C:` drive.
+
+> **⚠️ Important:** Make it a habit to run the Backup tool before deleting any container to ensure that "hard-to-reach" saves are safely stored in your Ajay Prefix archive.
+
+---
+
 ### How can I sync my Ajay Prefix saves across multiple devices?
 
 Since Ajay Prefix Pro redirects your saves to a visible folder on your storage (usually in the `Downloads` or `Z:\home\` directory), syncing is much easier than with standard emulators. You have two main ways to do this:
