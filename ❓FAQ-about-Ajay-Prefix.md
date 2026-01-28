@@ -47,3 +47,27 @@ To restore your progress, you simply need to move or copy your old save data int
 > **Tip:** Always verify the specific folder structure of your game (e.g., `Saved Games` vs `Profiles`) before moving files to ensure a perfect match.
 
 ---
+
+### How can I sync my Ajay Prefix saves across multiple devices?
+
+Since Ajay Prefix Pro redirects your saves to a visible folder on your storage (usually in the `Downloads` or `Z:\home\` directory), syncing is much easier than with standard emulators. You have two main ways to do this:
+
+#### Option 1: Automatic Cloud Sync (Recommended)
+You can use a third-party synchronization app to keep your save folders in sync automatically via the cloud (Google Drive, OneDrive, or Dropbox).
+
+* **Step 1:** Install an app like **Autosync (FolderSync)** or **Syncthing** on all devices.
+* **Step 2:** Point the app to your Ajay Prefix save folder (e.g., `D:/Ajay_prefix/save_data`).
+* **Step 3:** Set up a "Two-Way Sync" to a cloud folder.
+* **Result:** Whenever you finish playing on one device, Sync it manually or automatically.
+
+#### Option 2: Manual Transfer (No Internet Required)
+If you prefer not to use the cloud, you can move saves manually:
+
+* **Zip & Send:** Use a file manager to compress your `Ajay_prefix/save_data` folder into a `.zip` file.
+* **Transfer:** Send the file to your other device via USB, Bluetooth, or apps like **LocalSend**.
+* **Extract:** On the target device, extract the files into the **exact same directory path** where Ajay Prefix expects them.
+
+> **💡 Pro Tip:** If you use **Syncthing**, you can sync your saves directly between your Android phone and PC without using any cloud storage at all—it's private and very fast.
+
+---
+
