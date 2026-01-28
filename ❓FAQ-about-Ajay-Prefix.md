@@ -75,7 +75,7 @@ If you prefer not to use the cloud, you can move saves manually:
 Ajay Prefix Pro is the flagship version, featuring a modernized GUI and an expanded feature set. Keeping the older v10.19 menu updated with the same features is technically difficult and time-consuming.
 
 **The Technical Details:**
-* **Modernized Architecture:** The **Pro** version utilizes an updated script structure and enhanced GUI options that are not natively compatible with the older v10.19 framework.
+* **Modernized Architecture:** The **Pro** version utilizes an updated script structure and enhanced GUI options that aren't present on old start menu.
 * **Development Focus:** To provide the best experience, development energy is focused on the Pro version. Back-porting (converting) these latest scripts to work with the old start menu style requires significant manual labor that would delay new features.
 * **Optimized for Android:** While v10.19 is specifically tuned for Wine-related emulators on Android, it is designed for stability rather than feature density. 
 
