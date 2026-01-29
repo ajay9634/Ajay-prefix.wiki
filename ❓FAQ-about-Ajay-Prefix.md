@@ -1,4 +1,5 @@
-# 🎮 Ajay Prefix Pro: Frequently Asked Questions
+# 🎮 Ajay Prefix Pro: Frequently Asked Questions (WIP)
+
 ### Is Ajay Prefix open source?
 
 **Yes.** Ajay Prefix is an open-source project, but it is governed by a **custom license**. 
