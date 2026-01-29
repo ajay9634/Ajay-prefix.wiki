@@ -1,4 +1,23 @@
 # 🎮 Ajay Prefix Pro: Frequently Asked Questions
+### Is Ajay Prefix open source?
+
+**Yes.** Ajay Prefix is an open-source project, but it is governed by a **custom license**. 
+
+**Key License Details:**
+* **Personal Use:** You are free to view, modify, and use the scripts for your own personal, non-commercial setup.
+* **Redistribution:** Redistribution or commercial use of these scripts is not permitted without explicit written permission from the author.
+* **Proprietary Components:** Please note that while many scripts are visible, the author reserves the right to keep certain advanced tools or internal components private at their sole discretion.
+
+**How to Contribute:**
+Community feedback is what makes Ajay Prefix better! You can contribute in the following ways:
+* **Suggestions:** Share your ideas for new features in the GitHub **Discussions** or **Issues** section.
+* **Bug Reports:** If you find a bug, open an **Issue** with details about your device and emulator.
+* **Pull Requests (PR):** If you are a developer and have a fix or improvement, feel free to submit a Pull Request for review.
+* **Feedback:** Simply sharing your experience or compatibility reports for different games helps the entire community.
+
+> **Note:** For the full legal terms, please refer to the `LICENSE` file on the [Main GitHub Page](https://github.com/ajay9634/Ajay-prefix).
+
+---
 
 ### Why is Ajay Prefix recommended?
 Ajay Prefix Pro is an advanced optimization tool designed to protect your gaming progress. Its primary feature is **Game Save Redirection**, which moves your save files to a secure location. This ensures that even if you delete your container or reinstall the emulator, your progress remains safe.
