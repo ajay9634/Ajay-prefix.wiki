@@ -19,6 +19,26 @@ Community feedback is what makes Ajay Prefix better! You can contribute in the f
 
 ---
 
+### I am a modmaker or developer. Can I include Ajay Prefix in my Winlator mod or custom emulator?
+
+**Short Answer:**
+You are allowed to do so under the project's custom license, but it is **not recommended** for the stability of your users.
+
+**The Main Risks:**
+* **Breaking Changes:** Ajay Prefix is frequently updated. New versions often change how scripts or registry keys work, which can break compatibility with older versions that might be "baked into" your emulator.
+* **Support Conflicts:** If you include an older version in your mod, your users might try to update it using the official "Pro" scripts, leading to scripts crashes or broken save data path.
+* **Maintenance Burden:** It is very difficult to manually convert the latest Ajay Prefix scripts to remain compatible with custom, older start menus often found in emulator mods.
+
+**Best Practice for Devs:**
+Instead of pre-installing the prefix, we recommend providing a **link** to the official GitHub repository in your emulator's documentation. This ensures:
+1. Users always get the **latest version** with the most current fixes.
+2. Users can access the official **Uninstaller** and **Backup tools** if something goes wrong.
+3. You don't have to worry about your mod becoming "outdated" when a new Prefix version drops.
+
+> **💡 Note:** If you still wish to include it, please ensure you credit the project and link to the main GitHub page so users know where to find support.
+
+---
+
 ### Why is Ajay Prefix recommended?
 Ajay Prefix Pro is an advanced optimization tool designed to protect your gaming progress. Its primary feature is **Game Save Redirection**, which moves your save files to a secure location. This ensures that even if you delete your container or reinstall the emulator, your progress remains safe.
 
