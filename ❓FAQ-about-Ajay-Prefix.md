@@ -215,12 +215,13 @@ The uninstallation process depends on which version you are currently using. Ple
 #### For Ajay Prefix Pro
 Ajay Prefix Pro is designed with safety in mind and includes an uninstallation path:
 1. **Download the Uninstaller:** Download the `Uninstall_Ajay_Pro.bat` file from the official Release page.
-2. **Run the Script:** Run the file within your container. It will attempt to revert the registry changes and restore default paths.
+2. **Run the Script:** Run the file within your container. It will attempt to revert the registry changes and restore default paths.If standard uninstallation fails, you can use `Ajay.Prefix.Force.Uninstaller.exe` as a secondary option to force the removal.
 
 #### For Ajay Prefix v10.19 (and older)
 **Warning:** Version 10.19 does not have an automated uninstaller because it does not create a registry backup during installation. 
 * To "uninstall" this version, you will likely need to create a new, fresh container.
 * Alternatively, you would have to manually edit the Windows Registry to point the Shell Folders back to the default `C:` drive locations.
+* If standard uninstallation fails, you can use `Ajay.Prefix.Force.Uninstaller.exe` as a secondary option to force the removal.
 
 #### Important Safety Recommendations
 * **Manual Backups:** Before installing *any* version of Ajay Prefix, it is highly recommended to manually export your registry or back up your container.
