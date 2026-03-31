@@ -11,9 +11,9 @@
 
 ### O
 
-- Outlaws - delete ddraw and nglide dlls from game folder then install dgvoodoo2-v2.8-lutris.
+- Outlaws - delete ddraw and nglide dlls from game folder then install dgvoodoo2-v2_81_3.
 
 
 ### S
 
-- Star Wars Jedi Knight Jedi Academy - Install gldirect or TitaniumGL.
+- Star Wars Jedi Knight Jedi Academy - Install gldirect or TitaniumGL. It's not available in start menu.
