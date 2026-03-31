@@ -1,22 +1,5 @@
 # 🎮 Ajay Prefix Pro: Frequently Asked Questions (WIP)
 
-### Is Ajay Prefix open source?
-
-**Yes.** Ajay Prefix is an open-source project, but it is governed by a **custom license**. 
-
-**Key License Details:**
-* **Personal Use:** You are free to view, modify, and use the scripts for your own personal, non-commercial setup.
-* **Redistribution:** Redistribution or commercial use of these scripts is not permitted without explicit written permission from the author.
-* **Proprietary Components:** Please note that while many scripts are visible, the author reserves the right to keep certain advanced tools or internal components private at their sole discretion.
-
-**How to Contribute:**
-Community feedback is what makes Ajay Prefix better! You can contribute in the following ways:
-* **Suggestions:** Share your ideas for new features in the GitHub **Discussions** or **Issues** section.
-* **Bug Reports:** If you find a bug, open an **Issue** with details about your device and emulator.
-* **Pull Requests (PR):** If you are a developer and have a fix or improvement, feel free to submit a Pull Request for review.
-* **Feedback:** Simply sharing your experience or compatibility reports for different games helps the entire community.
-
-> **Note:** For the full legal terms, please refer to the `LICENSE` file on the [Main GitHub Page](https://github.com/ajay9634/Ajay-prefix).
 
 ---
 
@@ -40,7 +23,7 @@ Instead of pre-installing the prefix, we recommend providing a **link** to the o
 
 ---
 
-### Why is Ajay Prefix recommended?
+### Why is Ajay Prefix Pro recommended?
 Ajay Prefix Pro is an advanced optimization tool designed to protect your gaming progress. Its primary feature is **Game Save Redirection**, which moves your save files to a secure location. This ensures that even if you delete your container or reinstall the emulator, your progress remains safe.
 
 Additionally, it provides:
@@ -59,14 +42,8 @@ The following paths are linked to your secure storage location (usually on your 
 * `C:\Users\(User name)\AppData`
 * `C:\Users\(User name)\Documents`
 * `C:\Users\(User name)\Saved Games`
+* `C:\Users\Public\Documents`
 
-**Folders NOT Redirected:**
-* `C:\Users\Public`
-
-**What if my game saves to the Public folder?**
-Some games (especially older titles) store their data in `C:\Users\Public\Documents`. Since this path is **not** automatically redirected, you must use the **Backup & Restore Tool** from the Start Menu to manually archive these saves. 
-
-> **💡 Pro Tip:** If you notice a game isn't saving correctly, check if it has created a folder in `C:\Users\Public`. If it has, make sure to run the Backup tool before deleting your container!
 
 ---
 
@@ -75,13 +52,8 @@ Ajay Prefix Pro supports a wide range of Windows environments and Wine-based emu
 
 | Platform | Compatibility Status | Notes |
 | :--- | :--- | :--- |
-| **Windows 11** | ✅ Full Support | Works properly. Moving the **AppData** folder is necessary for full functionality. |
-| **Windows 10** | ⚠️ Partial Support | May work, but you **must** manually copy the AppData folder to the new location to avoid breaking functions. |
-| **Windows 8.1 & Older** | ❌ Not Supported | These versions are not supported. |
-| **Android (Wine Emulators)** | ✅ Full Support | Tested and verified on **Winlator (Official/Bionic)**, **GameHub**, and other major emulators. |
+| **Android (Wine Emulators)** | ✅ Full Support | Tested and verified on **Winlator (Official/Bionic)**, **GameHub**, and other pc emulators. |
 | **Linux (Wine)** | 🛠️ Experimental | Likely to work if 32-bit/64-bit environments are set up. Feedback is welcome! |
-
-> **Note:** Ajay Prefix **v10.19** is specifically optimized for Wine-related Emulators on Android.
 
 ---
 
