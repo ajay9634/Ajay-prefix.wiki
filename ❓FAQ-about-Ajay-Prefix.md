@@ -58,13 +58,13 @@ Ajay Prefix Pro supports a wide range of Windows environments and Wine-based emu
 ---
 
 ### Will it break my container in PC Emulators?
-**No.** Ajay Prefix is designed to be non-destructive. However, keep the following in mind:
+**No.** Ajay Prefix Pro is designed to be non-destructive. However, keep the following in mind:
 * **Dependencies:** While the prefix is safe, installing unnecessary third-party dependencies can sometimes cause issues. Only install what your game requires.
 * **Stability:** The prefix focuses on redirection and UI fixes, meaning your core system files remain intact.
 
 ---
 
-### After installing Ajay Prefix, why are my previous game saves not being detected?
+### After installing Ajay Prefix Pro, why are my previous game saves not being detected?
 
 **Reason:**
 This occurs because Ajay Prefix changes the default save path to a new, secure location to prevent data loss. Since your existing saves are still located in the old directory, the game cannot "see" them yet.
@@ -80,13 +80,13 @@ To restore your progress, you simply need to move or copy your old save data int
 
 ---
 
-### I am using Ajay Prefix, but some of my games are still saving to the C: drive. What should I do?
+### I am using Ajay Prefix Pro, but some of my games are still saving to the C: drive. What should I do?
 
 **The Situation:**
 While Ajay Prefix redirects many common save locations, some specific games are hardcoded to save only to the `C:` drive (usually deep within the `User/AppData` or `Documents` folders) and cannot be easily redirected.
 
 **The Solution:**
-You should use the **Backup & Restore Tool** included in the Ajay Prefix Start Menu.
+You should use the **Backup & Restore Tool** included in the Ajay Prefix Start Menu Or You can use Hybridizer app 
 
 * **After Playing:** Once you finish your gaming session, run the **Backup** tool. It will automatically scan the `C:` drive for known save paths and move that data to a secure archive in your external/protected storage.
 * **Switching Containers:** If you move to a new container or reinstall your emulator, simply run the **Restore** tool. It will inject your saved data back into the correct location on the new `C:` drive.
@@ -133,24 +133,10 @@ If you prefer not to use the cloud, you can move saves manually:
 
 ---
 
-### Why does Ajay Prefix v10.19 have fewer start menu options than Ajay Prefix Pro?
-
-**The Short Answer:**
-Ajay Prefix Pro is the flagship version, featuring a modernized GUI and an expanded feature set. Keeping the older v10.19 menu updated with the same features is technically difficult and time-consuming.
-
-**The Technical Details:**
-* **Modernized Architecture:** The **Pro** version utilizes an updated script structure and enhanced GUI options that aren't present on old start menu.
-* **Development Focus:** To provide the best experience, development energy is focused on the Pro version. Back-porting (converting) these latest scripts to work with the old start menu style requires significant manual labor that would delay new features.
-* **Optimized for Android:** While v10.19 is specifically tuned for Wine-related emulators on Android, it is designed for stability rather than feature density. 
-
-> **Recommendation:** If you want the most complete set of tools and the latest UI improvements, upgrading to the **Pro** version is highly recommended.
-
----
-
 ### I am a beginner. How do I know which dependencies I need to install?
 
 **The Simple Approach:**
-You don't need to install everything! For most games to run correctly, you only need the installing the necessary files directly from the **Start Menu** and ensuring **Wine Mono** is set up.
+You don't need to install everything! For most games to run correctly, you only need the installing the necessary Components directly from the **Start Menu** and ensuring **Wine Mono** is set up.
 
 **Common Requirements:**
 Most Windows games require these three basic components:
@@ -163,43 +149,5 @@ Most Windows games require these three basic components:
 * **XNA Framework:** Usually needed for older indie games or titles built with the XNA engine.
 
 > **💡 Pro Tip:** If a game doesn't start, check its "System Requirements" page on Steam or PCGamingWiki. It will usually list exactly which version of VC Redist or DirectX is required. **Less is more—only install what you actually need to keep your container fast and stable.**
-
----
-
-### I don't want to redirect my game saves, but I still want the Start Menu to install dependencies. How do I do this?
-
-**The Solution:**
-If you prefer to keep your save files in their default locations but want the convenience of the dependency installer, you should use **Ajay Prefix v10.10 (Install Start Menu Only)**.
-
-**How it works:**
-* **No Redirection:** This version does not touch your `AppData` or `Documents` paths. Your saves will remain inside the standard `C:` drive of your container.
-* **Essential Tools:** It includes a "lite" version of the Start Menu, focused specifically on installing the most important dependencies (like VC Redist and Direct3D).
-* **High Compatibility:** Because it doesn't move system folders, it is the safest option for users who are worried about path conflicts.
-
-> **Note:** Because this is a "Lite" script, it features fewer options than the **Pro** or **v10.19** versions. It is designed to be a simple, one-click solution for setting up a basic gaming environment.
-
----
-
-### How do I uninstall Ajay Prefix or Ajay Prefix Pro?
-
-The uninstallation process depends on which version you are currently using. Please read carefully to avoid losing access to your data.
-
-#### For Ajay Prefix Pro
-Ajay Prefix Pro is designed with safety in mind and includes an uninstallation path:
-1. **Download the Uninstaller:** Download the `Uninstall_Ajay_Pro.bat` file from the official Release page.
-2. **Run the Script:** Run the file within your container. It will attempt to revert the registry changes and restore default paths.
-3. If standard uninstallation fails, you can use `Ajay.Prefix.Force.Uninstaller.exe` as a secondary option to force the removal.
-
-#### For Ajay Prefix v10.19 (and older)
-**Warning:** Version 10.19 does not have an automated uninstaller because it does not create a registry backup during installation. 
-* To "uninstall" this version, you will likely need to create a new, fresh container.
-* Alternatively, you would have to manually edit the Windows Registry to point the Shell Folders back to the default `C:` drive locations.
-* If standard uninstallation fails, you can use `Ajay.Prefix.Force.Uninstaller.exe` as a secondary option to force the removal.
-
-#### Important Safety Recommendations
-* **Manual Backups:** Before installing *any* version of Ajay Prefix, it is highly recommended to manually export your registry or back up your container.
-* **Rollback:** If the Pro uninstaller fails for any reason, having a manual backup allows you to "Rollback" your system to its state before the prefix was applied.
-
-> **⚠️ Caution:** Uninstalling the prefix will stop the system from looking at your external save location. Ensure you have moved your saves back to the `C:` drive before uninstalling, or they will appear to be "missing."
 
 ---
