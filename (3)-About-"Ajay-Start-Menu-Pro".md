@@ -1,8 +1,7 @@
 # Info
 
-These Start Menu Pro Scripts are maintained using sources from [ajay9634 on GitHub](https://github.com/ajay9634).  
-An **internet connection is required** to update.  
-Most links and scripts are based on **Winetricks**.
+These Start Menu Pro Scripts are maintained using sources from [ajay9634 on GitHub](https://github.com/ajay9634).   
+Some links and scripts are based on **Winetricks**.
 
 ---
 
@@ -15,12 +14,5 @@ Most links and scripts are based on **Winetricks**.
 - `5. Fixes`
 - `6. Misc And Apps`  
 - `7. Wrapper`
-- `Ajay Prefix Pro Apps Store`
-- `Ajay_CDrive_Backup_Restore_Tool`
-- `Ajay_Registry_Export_Import_Tool`
-- `Ajay_Registry_Viewer`  
-- `App Paths Manager`
-- `Check_Ajay_Prefix_Pro_Status`
-- `Multi App Launcher`  
-- `Update_All_Scripts_Pro`  
-  
+- `8. Wine Tools`
+- `9. Ajay Prefix Settings and Apps`
