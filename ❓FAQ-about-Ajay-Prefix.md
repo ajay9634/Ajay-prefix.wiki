@@ -151,3 +151,10 @@ Most Windows games require these three basic components:
 > **💡 Pro Tip:** If a game doesn't start, check its "System Requirements" page on Steam or PCGamingWiki. It will usually list exactly which version of VC Redist or DirectX is required. **Less is more—only install what you actually need to keep your container fast and stable.**
 
 ---
+
+### I accidentally installed a wrapper to syswow64; how do I restore the system DLLs?
+
+You should install WineD3D first; afterward, you can install DXVK from the Start menu or change the DXVK version in the container settings.
+
+
+---
