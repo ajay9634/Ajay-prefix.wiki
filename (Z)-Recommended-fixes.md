@@ -16,4 +16,4 @@
 
 ### S
 
-- Star Wars Jedi Knight Jedi Academy - Install opengl wrapper to game folder.
+- Star Wars Jedi Knight Jedi Academy - Install gldirect or TitaniumGL.
