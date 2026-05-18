@@ -42,6 +42,23 @@ Some games save their data to hardcoded paths. You must apply Hybridizer to redi
 
 ---
 
+### 🪟 How to Access Ajay Start Menu Pro
+
+Normally, you can find the `Ajay_Start_Menu_Pro_Viewer` shortcut directly inside the Wine Start Menu. 
+
+If you cannot access it (for example, when using GameHub), you can manually launch it using the following steps:
+1. Open **Task Manager** (`taskmgr`).
+2. Select **New Task**.
+3. Type `AjayStartMenuPro.exe` and press Enter.
+
+---
+
+### 💡 Pinning to the Wine Start Menu
+If you want to add all `Ajay Start Menu Pro` shortcuts permanently to the Wine Start Menu, open Ajay Start Menu Pro and run the **"Copy to ProgramData"** option (as shown in the screenshot below).
+
+
+---
+
 ### 📽️ Screenshots
 <img src="https://github.com/user-attachments/assets/1e2c119d-70f4-4808-ac59-1ce7c04832cc" style="max-width: 100%; height: auto;" alt="Installer Screenshot" />
 
@@ -56,3 +73,5 @@ Some games save their data to hardcoded paths. You must apply Hybridizer to redi
 <p align="center">
   <img src="https://github.com/user-attachments/assets/7e632487-6acb-4d84-b66f-67037392713e" style="max-width: 80%; height: auto;" alt="Screenshot_2026-05-18-06-21-09-728_com winlator" />
 </p>
+
+---
