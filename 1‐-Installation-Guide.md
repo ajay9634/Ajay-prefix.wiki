@@ -44,3 +44,15 @@ Some games save their data to hardcoded paths. You must apply Hybridizer to redi
 
 ### 📽️ Screenshots
 <img src="https://github.com/user-attachments/assets/1e2c119d-70f4-4808-ac59-1ce7c04832cc" style="max-width: 100%; height: auto;" alt="Installer Screenshot" />
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9ef3a213-867b-49e3-a830-463cefb6d2a6" style="max-width: 80%; height: auto;" alt="Screenshot_2026-05-18-06-24-37-000_com winlator" />
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/cbd7be63-81b6-424d-a605-9e53b3c4d3cc" style="max-width: 80%; height: auto;" alt="Screenshot_2026-05-18-06-23-59-406_com winlator" />
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7e632487-6acb-4d84-b66f-67037392713e" style="max-width: 80%; height: auto;" alt="Screenshot_2026-05-18-06-21-09-728_com winlator" />
+</p>
