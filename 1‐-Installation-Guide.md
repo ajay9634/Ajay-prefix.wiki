@@ -1,0 +1,25 @@
+## ⚙️ Installation Guide
+
+1.  📦 **Extract:** Unpack `Ajay_Prefix_Pro_v1.7.1_x64_offline.7z` using ZArchiver or a similar tool.
+2.  ⚙️ **Execute:** Run `Install Setup (for wine).bat`.
+3.  🔄 **Mode Selection:** Choose `Start Menu Only`, `Prefix Only`, or **Both (Recommended)**. (See *Choice Mode Help* below).
+4.  🗂️ **Configure Paths:** Select an **Offline Cache Folder** and a **Save Data Folder**.
+5.  💾 **Finalize:** Click **Save and Exit** and wait for the automated script to finish.
+6.  🔄 **Restart:** Restart the Wine server/container to apply changes.
+7.  ✔️ **Verify:** Check the installation status via the Start Menu Viewer.
+
+> [!IMPORTANT]
+> **Change user folder name:** If you were using an older Ajay Prefix, after installing the latest Ajay Prefix v1.7.1, you must rename the "xuser" folder to "Ajay". This is located in: `Ajay_prefix\save_data\users\`
+
+---
+
+### 🛠️ Installation Help (Choice Mode)
+
+* **1. Start Menu Only:**
+    Choose this if you only want Start Menu dependencies. You **cannot** redirect game save paths, and all prefix-related tools will be unavailable.
+* **2. Prefix Only:**
+    Choose this for full access to all prefix tools and save redirection. You **cannot** install dependencies in this mode.
+* **3. Both (Recommended):**
+    The full experience. Provides access to the complete Start Menu, all dependencies, and all prefix tools.
+
+---
