@@ -35,3 +35,12 @@
     The full experience. Provides access to the complete Start Menu, all dependencies, and all prefix tools.
 
 ---
+
+### ⚙️ Apply Hybridizer - Necessary Step
+
+Some games save their data to hardcoded paths. You must apply Hybridizer to redirect these hardcoded paths. This app redirects %UserProfile% and %Public% to `save_data\users2\`.  [Read More](https://github.com/ajay9634/Ajay-prefix/wiki/(4)-About-%22Ajay-Profile-Hybridizer%22)
+
+---
+
+### 📽️ Screenshots
+
