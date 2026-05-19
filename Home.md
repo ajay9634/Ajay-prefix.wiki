@@ -1,6 +1,6 @@
 
 ![ajay prefix logo](https://github.com/ajay9634/Ajay-prefix/blob/main/.github/logo.png)
-Welcome to the Ajay-prefix Pro v1.6 wiki!
+Welcome to the Ajay-prefix Pro v1.7.1 wiki!
 
 # Info
 
