@@ -95,6 +95,13 @@ You should use the **Backup & Restore Tool** included in the Ajay Prefix Start M
 
 ---
 
+### Some of my games are loading slow after installing Ajay Prefix. How do I fix this?
+
+**A:** Some games use a caching process in the AppData location. Because this location is redirected to a custom path, it runs slower compared to internal drives. If there are thousands of cache files, the game loading process will definitely slow down. For such games, it is better either to avoid installing Ajay Prefix or to install it on drive Z, if that drive is accessible. (Example game: Kingdoms of Amalur: Reckoning)
+
+
+---
+
 ### Some of my games stopped working after installing Ajay Prefix. How do I fix this?
 
 **1. Use a Fresh Container (Highly Recommended)**
