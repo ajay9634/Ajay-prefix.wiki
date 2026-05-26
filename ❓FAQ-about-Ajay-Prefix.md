@@ -19,7 +19,7 @@ Instead of pre-installing the prefix, we recommend providing a **link** to the o
 2. Users can access the official **Uninstaller** and **Backup tools** if something goes wrong.
 3. You don't have to worry about your mod becoming "outdated" when a new Prefix version drops.
 
-> **💡 Note:** If you still wish to include it,You can add [Ajay Prefix Pro Downloader tool(https://github.com/ajay9634/Ajay-prefix/tree/Resources/Ajay Prefix Pro Downloader). It's an Autoit script which can be compiled to exe. Please ensure you credit the project and link to the main GitHub page so users know where to find support.
+> **💡 Note:** If you still wish to include it,You can add `Ajay Prefix Pro Downloader tool` (https://github.com/ajay9634/Ajay-prefix/tree/Resources/Ajay Prefix Pro Downloader). It's an Autoit script which can be compiled to exe. Please ensure you credit the project and link to the main GitHub page so users know where to find support.
 
 ---
 
