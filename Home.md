@@ -21,3 +21,16 @@ Some links and scripts are based on **Winetricks**.
 - `8. Wine Tools`
 - `9. Ajay Prefix Settings and Apps`
 
+---
+
+# Screenshot
+
+<div align="center">
+
+<img width="800" alt="Screenshot_2026-05-27-07-10-23-666" src="https://github.com/user-attachments/assets/9062e00c-a74a-4881-b561-92fb50de855b" />
+
+<img width="800" alt="Screenshot_2026-05-27-07-10-45-774" src="https://github.com/user-attachments/assets/909297f9-e882-4216-b73d-14a1b8697312" />
+
+</div>
+
+
