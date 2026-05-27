@@ -26,9 +26,6 @@ Some links and scripts are based on **Winetricks**.
 # Screenshot
 
 <div align="center">
-  <img width="800" src="https://github.com/user-attachments/assets/9062e00c-a74a-4881-b561-92fb50de855b" />
-  <br>
-  <img width="800" src="https://github.com/user-attachments/assets/909297f9-e882-4216-b73d-14a1b8697312" />
+  <img width="1000" alt="Screenshot" src="https://github.com/user-attachments/assets/bdb958ac-ebdd-46bb-8167-7653cb4d60a3" />
 </div>
-
 
