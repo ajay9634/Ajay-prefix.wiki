@@ -12,4 +12,7 @@ Screenshots-
 
 </div>
 
+---
+
+You can get Scripts Updater Tool from Sourceforge Link.
 
