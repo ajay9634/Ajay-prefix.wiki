@@ -9,7 +9,7 @@ To fully uninstall the Ajay Prefix Pro, please follow these steps in order:
 
 ## 🗑️ Extra Removal Steps if Hybridizer is Applied
 
-The uninstaller will prompt you to restore Drive C within the Hybridizer app. After applying the restore, restart the container and run the uninstaller again. It will now successfully remove Ajay Prefix Pro.
+The uninstaller will prompt you to restore Drive C within the Hybridizer app (It won't ask in V1.9 Uninstaller because automatic process). After applying the restore, restart the container and run the uninstaller again. It will now successfully remove Ajay Prefix Pro.
 
 ---
 
