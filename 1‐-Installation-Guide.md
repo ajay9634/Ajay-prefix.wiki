@@ -1,6 +1,6 @@
 ## ⚙️ Installation zip
 
-1.  📦 **Extract:** Unpack `Ajay_Prefix_Pro_v1.8_x64_offline.7z` using ZArchiver or a similar tool.
+1.  📦 **Extract:** Unpack `Ajay_Prefix_Pro_v1.9_x64_offline.7z` using ZArchiver or a similar tool.
 2.  ⚙️ **Execute:** Run `Install Setup (for wine).bat`.
 3.  🔄 **Mode Selection:** Choose `Only Start Menu`, `Only Prefix`, or **Both (Recommended)**. (See *Choice Mode Help* below).
 4.  🗂️ **Configure Paths:** Select an **Offline Cache Folder** and a **Save Data Folder**.
@@ -13,7 +13,7 @@
 
 ## ⚙️ Installation exe
 
-1.  📦 **Run:** Run `Ajay_Prefix_Pro_v1.8_offline_Installer.exe`.
+1.  📦 **Run:** Run `Ajay_Prefix_Pro_v1.9_offline_Installer.exe`.
 2.  ⚙️ **Choose install option:** Select install option `Install Ajay Prefix Pro`.
 3.  🔄 **Mode Selection:** Choose `Only Start Menu`, `Only Prefix`, or **Both (Recommended)**. (See *Choice Mode Help* below).
 4.  🗂️ **Configure Paths:** Select an **Offline Cache Folder** and a **Save Data Folder**.
