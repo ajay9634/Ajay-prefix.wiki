@@ -9,7 +9,7 @@
 
 Yes, Ajay Prefix Pro v1.9 Offline is the Last stable Release. Don't add any previous version of Ajay Prefix.
 
-> **💡 Note:** If you wish to include all in one tool, you can add the `Ajay Prefix Pro Downloader tool` exe from sourceforge. Please ensure you credit the project and link to the [main GitHub repository](https://github.com/ajay9634/Ajay-prefix) so users know where to find support.
+> **💡 Note:** If you wish to include all in one tool, you can add the `Ajay Prefix Pro Downloader` exe from sourceforge. Please ensure you credit the project and link to the [main GitHub repository](https://github.com/ajay9634/Ajay-prefix) so users know where to find support.
 
 ---
 
