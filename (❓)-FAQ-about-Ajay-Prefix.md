@@ -7,9 +7,9 @@
 
 **Short Answer:**
 
-Yes, Ajay Prefix Pro v1.9 Offline is the Last stable Release. Don't add any previous version of Ajay Prefix.
+Yes, but without modification. The MD5 and checksum must match the official GitHub release package. Furthermore, Ajay Prefix Pro v1.9 Offline is the final stable release; please do not include any previous versions.
 
-> **💡 Note:** If you wish to include all in one tool, you can add the `Ajay Prefix Pro Downloader` exe from sourceforge. Please ensure you credit the project and link to the [main GitHub repository](https://github.com/ajay9634/Ajay-prefix) so users know where to find support.
+> **💡 Note:** If you wish to include an all-in-one tool, you can add the `Ajay Prefix Pro Downloader` executable from SourceForge. Please ensure you credit the project and link to the [main GitHub repository](https://github.com/ajay9634/Ajay-prefix) so users know where to find support.
 
 ---
 
